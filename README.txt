@@ -49,4 +49,4 @@ On any post or page containing `[TPAY]`, add the following Custom Fields (enable
 
 == Support ==
 
-Visit https://support.21t.cc or https://21t.cc/contact/ for support requests.
+Visit https://support.21t.cc or http://support.21t.cc/new-ticket for support requests.

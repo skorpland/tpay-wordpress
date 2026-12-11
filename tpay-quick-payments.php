@@ -78,7 +78,7 @@ function wordpressTpayInit()
             $pluginLinks = array(
                             'settings' => '<a href="'. esc_url(admin_url('admin.php?page=tpay')) .'">Settings</a>',
                             'docs'     => '<a href="https://21t.cc">Docs</a>',
-                            'support'  => '<a href="https://21t.cc/contact/">Support</a>'
+                            'support'  => '<a href="http://support.21t.cc/new-ticket">Support</a>'
                         );
 
             $links = array_merge($links, $pluginLinks);
